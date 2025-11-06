@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+          
+</head>
+ 
+<body>
+ <section class="todo">
+    <h2>TO-do list</h2>
+    <div class="input">
+        <input type="text" class="input-field" id="todoInput" placeholder="Add to new todo">
+        <button class="btn">Add</button>
+    </div>
+    <ul class="scroll">
+        <li id="todoList"></li>
+    </ul>
+    <div>
+        <hr class="counter">
+        <div class="counter-container">
+            <p><span id="todoCount">0</span> Items total</p>
+            <button id="deleteButton">Delete All</button>
+        </div>
+    </div>
+        <button id="deleteSelectedButton">Delete Selected</button>
+   </section>
+   <footer>
+    <div class="footer">
+        <p class="made-by">Made By</p>
+        <p class="author">John Doe</p>
+    </div>
+   </footer> 
+   <script src="index.js"></script>       
+</body>
+</html>
